@@ -6,7 +6,7 @@ function App() {
   const [text, setText] = useState("");
 
 
-  const API = "http://44.220.193.152:5000/api/tasks";
+  const API = "http://44.210.237.137:5000/api/tasks";
 
   // GET tasks
   const getTasks = async () => {
